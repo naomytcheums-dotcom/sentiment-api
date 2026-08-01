@@ -6,6 +6,8 @@
 ![OpenAI SDK](https://img.shields.io/badge/OpenAI_SDK-412991?style=flat&logo=openai&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=white)
 
+**[Live API](https://sentiment-api-dt21.onrender.com)** — try it interactively at **[/docs](https://sentiment-api-dt21.onrender.com/docs)**
+
 A small, focused REST API: send it text, get back a sentiment verdict, a confidence score, descriptive tone tags, and a short explanation. Built as a standalone backend service — no frontend, no database. Interactive documentation (Swagger UI) is generated automatically by FastAPI.
 
 ## Endpoint
@@ -53,7 +55,7 @@ Interactive Swagger UI — try the API directly from your browser.
 ## Example
 
 ```bash
-curl -X POST https://your-deployment.onrender.com/api/analyze-sentiment \
+curl -X POST https://sentiment-api-dt21.onrender.com/api/analyze-sentiment \
   -H "Content-Type: application/json" \
   -H "X-API-Key: your-key-if-set" \
   -d '{"text": "This is the best purchase I have made all year!"}'
